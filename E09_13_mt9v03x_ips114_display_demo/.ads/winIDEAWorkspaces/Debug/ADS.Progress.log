@@ -1,0 +1,16 @@
+LOADING	C:\Users\xiong\AURIX-v1.10.2-workspace\E09_13_mt9v03x_ips114_display_demo\Debug\E09_13_mt9v03x_ips114_display_demo.elf
+EMULATION	Probe - System; Root
+EMULATION	Initial debug frequency set
+EMULATION	Asserting reset
+EMULATION	Connected to SoC/core(s)
+EMULATION	Finished connecting to SoC
+EMULATION	Releasing reset
+EMULATION	Initialization script (if any) done
+No RAM which needs initialization found
+EMULATION	Final debug frequency set
+EMULATION	SoC ID match OK
+SoC	Detected device: TC260 series, rev. BB
+EMULATION	STARTED
+PROGRAMMING 	69538 bytes
+PROGRAMMING	Infineon TC26x_PFLASH_2MB5 (7 sectors)
+EMULATION	END - Without cleanup
